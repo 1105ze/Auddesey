@@ -1,0 +1,20 @@
+            /*JSpinner fontSizeSpinner = new JSpinner();
+            fontSizeSpinner.setBounds(0, 0, 50, 50);
+            fontSizeSpinner.setValue(20);
+            fontSizeSpinner.addChangeListener(new ChangeListener(){
+                @Override
+                public void stateChanged(ChangeEvent e) {
+                    wrapArea.setFont(new Font(wrapArea.getFont().getFamily(),Font.PLAIN,(int)fontSizeSpinner.getValue()));
+                }
+            }); */
+            
+           /* String[] fonts = GraphicsEnvironment.getLocalGraphicsEnvironment().getAvailableFontFamilyNames();
+            JComboBox fontbox = new JComboBox(fonts);
+            fontbox.setBounds(50, 0, 200, 50);
+            fontbox.addActionListener(new ActionListener(){
+                @Override
+                public void actionPerformed(ActionEvent e) {
+                wrapArea.setFont(new Font((String)fontbox.getSelectedItem(),Font.PLAIN,wrapArea.getFont().getSize()));
+                }   
+            });
+            fontbox.setSelectedItem("Arial"); */
